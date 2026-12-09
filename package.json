@@ -24,7 +24,7 @@
 		"unified": "^11.0.5"
 	},
 	"devDependencies": {
-		"@sapphire/ts-config": "^5.0.0",
+		"@sapphire/ts-config": "^6.0.0",
 		"@types/cheerio": "^1.0.0",
 		"@types/express": "^5.0.0",
 		"bun-types": "^1.0.9",
